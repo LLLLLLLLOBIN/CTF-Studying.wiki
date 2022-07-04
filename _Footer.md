@@ -2,7 +2,7 @@
 待整理
 
 2022-7-04 Day-2:
-HTML 图像：
+**HTML 图像：**
 涉及到相关标签：图像标签<img>和源属性（Src）
 <img>是空标签，只含属性且没有闭合标签（</img>）
 源属性(src)指“sorce”。源属性的值是图像的 URL 地址。
@@ -12,8 +12,12 @@ URL 指存储图像的位置。如果名为 "boat.gif" 的图像位于 www.luobi
 
 替换文本属性（Alt）
 alt 属性用来为图像定义一串预备的可替换的文本。替换文本属性的值是用户定义的。
-<img src="boat.gif" alt="Big Boat">
+img src="boat.gif" alt="Big Boat" * 
 相关应用：
 背景图片：<body background="/i/eg_background.jpg">
 ![D2$K~HWR{R56VF@1RE{20}5](https://user-images.githubusercontent.com/108640492/177070108-6944079f-c58a-42dd-8295-646d800a420f.png)
+图片排列：<p>图像 img src="url" align="bottom" 在文本中</p>
+<p>图像 img src="url" align="middle" 在文本中</p>
+<p>图像 img src="url" align="top" 在文本中</p>
+![563JU7E8{(OR ~{I$%2SXZC](https://user-images.githubusercontent.com/108640492/177070563-6b8f9b17-aca2-4049-bf4c-fa80c4fe1d92.png)
 
