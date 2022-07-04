@@ -31,3 +31,5 @@ img src="boat.gif" alt="Big Boat" *
 
 图片大小： 通过width（宽）height(高) 两个属性的值来规定图片大小
  
+图像链接：< a href="url" > <img src="url> < /a>
+通过在<a>标签中嵌入<img>标签来实现
