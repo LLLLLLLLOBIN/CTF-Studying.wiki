@@ -95,3 +95,7 @@ HTML 文件路径：
 
 绝对文件路径(指向因特网文件的完整URL)
 //<img src="https://www.w3school.com.cn/images/picture.jpg" alt="flower">
+
+相对文件路径(指向了相对于当前页面的文件)
+eg://<img src="/xxx/xxx.jpg"> 
+
