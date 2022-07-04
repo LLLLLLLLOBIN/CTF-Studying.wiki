@@ -1,3 +1,19 @@
 2022-7-03 Day-1：
 待整理
+
 2022-7-04 Day-2:
+HTML 图像：
+涉及到相关标签：图像标签<img>和源属性（Src）
+<img>是空标签，只含属性且没有闭合标签（</img>）
+源属性(src)指“sorce”。源属性的值是图像的 URL 地址。
+ eg：<img src="url" />
+URL 指存储图像的位置。如果名为 "boat.gif" 的图像位于 www.luobin.com.cn 的 images 目录中，那么其 URL 为 http://www.luobin.com.cn/images/boat.gif。
+浏览器将图像显示在文档中图像标签出现的地方。如果你将图像标签置于两个段落之间，那么浏览器会首先显示第一个段落，然后显示图片，最后显示第二段。
+
+替换文本属性（Alt）
+alt 属性用来为图像定义一串预备的可替换的文本。替换文本属性的值是用户定义的。
+<img src="boat.gif" alt="Big Boat">
+相关应用：
+背景图片：<body background="/i/eg_background.jpg">
+![D2$K~HWR{R56VF@1RE{20}5](https://user-images.githubusercontent.com/108640492/177070108-6944079f-c58a-42dd-8295-646d800a420f.png)
+
