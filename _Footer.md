@@ -59,10 +59,39 @@ area(定义图像可点击部分)
 
 **HTML表格**
 
-每个表格都由<table>标签开始
+每个表格都由//<table>标签开始
 
-每个表格行都由<tr>标签开始
+每个表格行都由//<tr>标签开始
 
-每个表格数据都由<td>标签开始
+每个表格数据都由//<td>标签开始
 
 表格还具有frame（边框）属性
+
+HTML  iframe
+
+用于在网页内显示网页
+
+用法： //<iframe src="url"> </iframe> 
+
+width height 设置页面内页面的宽度与高度
+
+//<iframe src="url" width="xxx" height="xxx"> </iframe>
+
+HTML 文件路径：
+
+文件路径描述了网站文件夹结构中某个文件的位置
+
+文件路径在链接外部文件时会被用到：
+
+1.网页
+
+2.图像
+
+3.样式表
+
+4.javascript
+
+类型：
+
+绝对文件路径(指向因特网文件的完整URL)
+//<img src="https://www.w3school.com.cn/images/picture.jpg" alt="flower">
