@@ -99,3 +99,7 @@ HTML 文件路径：
 相对文件路径(指向了相对于当前页面的文件)
 eg:// img src="/xxx/xxx.jpg"
 
+2022-7-04 Day-3:
+HTML DOM学习
+
+事件监听器-addEventListener（）
